@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "id": "{{ skill_id }}",
+  "name": "{{ skill_name }}",
+  "version": "0.1.0-snapshot",
+  "manifest_compat": ">=0.5.0",
+  "description": "TODO: describe what this skill does.",
+  "category": "Other",
+  "trust_level": "local",
+  "author": {
+    "id": "{{ author_id }}",
+    "name": "{{ author_name }}",
+    "namespace": "{{ author_namespace }}"
+  },
+  "entry": {"module": "boss"},
+  "license": "MIT",
+  "permissions": {"tools": []},
+  "min_age": 0,
+  "pricing": {"model": "free"},
+  "capabilities": {"interactive": false, "passive": true}
+}

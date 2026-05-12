@@ -1,0 +1,15 @@
+# {{ skill_name }} — REQUIRED per-install overrides.
+#
+# Copy this file to skill.properties on each install and fill in real
+# values. Anything sensitive (login credentials, API tokens, machine-
+# specific paths) lives here, NEVER in skill.defaults.properties.
+
+# Login credentials, if your workflow needs them.
+# (Prefer 2FA + persistent profile over plaintext passwords.)
+LOGIN_USERNAME=
+LOGIN_PASSWORD=
+
+# Override the target URL per environment if you need to (staging
+# vs prod). Leave commented to use the default from
+# skill.defaults.properties.
+# TARGET_URL=

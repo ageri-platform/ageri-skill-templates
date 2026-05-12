@@ -1,0 +1,9 @@
+# {{ skill_name }} — REQUIRED runtime configuration (per-install overrides).
+#
+# Copy this file to skill.properties on each install and fill in real
+# values. Anything sensitive (API tokens, secrets, machine-specific
+# paths) lives here, NOT in skill.defaults.properties.
+
+# No required overrides yet — add your own keys here as your skill
+# grows. Example:
+#   API_TOKEN=

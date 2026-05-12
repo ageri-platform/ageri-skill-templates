@@ -1,0 +1,7 @@
+# {{ skill_name }} — REQUIRED per-install overrides.
+#
+# Cognitive skills usually have nothing to put here — the LLM
+# credentials come from the host Ageri install, not from the skill.
+#
+# Add a key here if your skill takes per-install configuration
+# (e.g. a regional persona variant, a domain-specific prompt addendum).

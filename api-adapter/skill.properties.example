@@ -1,0 +1,13 @@
+# {{ skill_name }} — REQUIRED per-install overrides.
+#
+# Copy this file to skill.properties on each install and fill in real
+# values. NEVER commit skill.properties — it contains secrets.
+
+# Bearer token for the target API. Get one from <where authors get tokens>.
+# Leave empty if your API doesn't require auth.
+API_TOKEN=
+
+# Override the base URL if your install needs a non-default environment
+# (staging, regional endpoint). Leave commented to use the default from
+# skill.defaults.properties.
+# API_BASE_URL=
